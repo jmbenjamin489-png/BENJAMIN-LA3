@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of John Michel Benjamin - BSIT Student">
+    <title>Personal Portfolio | John Michel Benjamin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+    <header>
+        <h1>John Michel Benjamin</h1>
+        <p>BSIT Student</p>
+        <button id="theme-toggle" class="theme-toggle" type="button">Dark Mode</button>
+    </header>
+
+    
+    <nav>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu">☰ Menu</button>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+   
+    <main>
+
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am a Bachelor of Science in Information Technology (BSIT) student.
+                I am currently learning programming and web development. I enjoy building
+                simple systems, practicing CRUD applications, and improving my technical
+                skills step by step.
+            </p>
+        </section>
+
+        
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Online Food Ordering System</h3>
+                <p>
+                    A web-based system that allows users to browse food items, place orders,
+                    and manage transactions. This project helped me understand CRUD operations,
+                    user interaction, and basic database integration.
+                </p>
+            </article>
+
+            <article>
+                <h3>Student Management System (CRUD Application)</h3>
+                <p>
+                    A CRUD-based application used to manage student records such as personal
+                    information, courses, and enrollment details. This project strengthened
+                    my skills in database handling and system logic.
+                </p>
+            </article>
+
+            <article>
+                <h3>Lending System</h3>
+                <p>
+                    A system designed to manage borrowing and returning of items. It tracks
+                    borrowers, due dates, and transaction records to ensure proper monitoring
+                    and organization.
+                </p>
+            </article>
+
+        </section>
+
+        
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+            <p>Email: <a href="mailto:jmbenjamin489@gmail.com">jmbenjamin489@gmail.com</a></p>
+            <p>Phone: 09486279072</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 John Michel Benjamin. All rights reserved.</p>
+        <p>
+            <a href="#">Facebook</a> |
+            <a href="#">GitHub</a> |
+            <a href="#">Netlify</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
